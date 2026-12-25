@@ -1,0 +1,61 @@
+.un-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 8px 12px;
+  margin: 8px 0;
+  background: var(--background-secondary);
+}
+.un-card > summary { cursor: pointer; font-weight: 600; }
+.un-heading { font-weight: 600; margin: 12px 0 4px; }
+.un-row { display: flex; align-items: center; gap: 6px; padding: 4px 0; }
+.un-row a { flex: 1; }
+.un-children { margin-left: 16px; border-left: 1px solid var(--background-modifier-border); padding-left: 8px; }
+.un-empty { color: var(--text-muted); }
+.un-has-footer > .un-footer {
+  margin-top: 24px;
+  padding: 4px 0 48px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+.un-has-footer > .cm-contentContainer > .cm-content {
+  padding-bottom: 32px !important;
+  min-height: 0 !important;
+}
+.un-bar > details {
+  margin: 4px 0 16px;
+  font-size: var(--font-ui-small);
+}
+.un-bar summary {
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.un-bar .un-row { padding: 6px 0 6px 16px; }
+.un-bar .un-row a { flex: 0 1 auto; }
+.un-cal-head { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+.un-cal-title { flex: 1; text-align: center; font-weight: 600; }
+.un-cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; margin-bottom: 16px; }
+.un-cal-weekday { text-align: center; font-size: var(--font-ui-smaller); color: var(--text-muted); padding: 4px 0; }
+.un-cal-grid .un-cal-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0;
+  line-height: 1.2;
+  background: transparent;
+  box-shadow: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+.un-cal-grid .un-cal-day:hover { background: var(--background-modifier-hover); }
+.un-cal-grid .un-cal-day.is-outside { color: var(--text-faint); }
+.un-cal-grid .un-cal-day.is-today { border-color: var(--interactive-accent); }
+.un-cal-grid .un-cal-day.is-selected { background: var(--interactive-accent); color: var(--text-on-accent); }
+.un-cal-count { font-size: 10px; min-height: 12px; color: var(--text-accent); }
+.is-selected > .un-cal-count { color: inherit; }
+.un-cal-note { display: flex; gap: 10px; padding: 6px 0; }
+.un-cal-time { flex: 0 0 42px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.un-cal-name { min-width: 0; overflow-wrap: anywhere; }
+.un-cal-parents { font-size: var(--font-ui-smaller); color: var(--text-muted); }

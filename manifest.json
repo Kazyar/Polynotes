@@ -1,0 +1,9 @@
+{
+  "id": "unternotizen",
+  "name": "Unternotizen",
+  "version": "0.8.0",
+  "minAppVersion": "1.8.7",
+  "description": "Legt beim Schreiben Unternotizen als echte Dateien an und verknüpft sie über die Eigenschaft parents mit einer oder mehreren Hauptnotizen.",
+  "author": "Rene Kaiser",
+  "isDesktopOnly": false
+}
